@@ -1,0 +1,2 @@
+This Android project implements GraphenOS PIN scrambling feature. It runs as Accessibility Service and draws PIN digit keys in random way each login. It requires Android 9 Pie, API 28.
+The application  doesn't run on device boot, no root needed, it doesn't collect, write or save any of your data and has no internet access permission.
